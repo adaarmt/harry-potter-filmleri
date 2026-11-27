@@ -1,0 +1,132 @@
+html { scroll-behavior:smooth; }
+.baslik{
+    background-color: #5A1E1E;
+    padding: 5px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    top:0;
+    position: sticky;
+    z-index: 100;
+    margin: -8px;
+   flex-wrap: wrap; gap: 8px;
+}
+/*film1 içinde afiş ve bilgi var bilgi içinde info-card ve frag var*/
+.film{
+    background-color: #D3C7B0; 
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    margin: 20px;
+    flex-wrap: wrap;
+    scroll-margin-top: 120px;
+}
+p{
+    font-size: 18px;
+}
+
+.film-afis{
+    background-color: #EFE7D6;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 10px;
+    height: fit-content;
+    flex-shrink: 0;
+    width: 350px;
+    
+}
+.film-afis img{
+    width: 320px;
+    height: auto;
+}
+.film-bilgi{
+    background-color: #EFE7D6;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    box-sizing: border-box;
+    height: fit-content;
+    flex: 1;
+    min-width: 300px;
+    
+
+}
+.film-info-card{
+    background-color:#f0eadc;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+    text-align: left;
+    box-sizing: border-box;
+    border: 1px solid;
+    margin-bottom: 20px;
+}
+.film-frag{
+    background-color: #5A1E1E;
+    color: #EFE7D6;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+    text-align: left;
+    box-sizing:content-box;
+    border: 1px solid;
+    width: fit-content;
+    margin-bottom: 20px;
+    &:hover{ color: #742828;}
+    
+    
+}
+a{
+    text-decoration: none;
+    color: #EFE7D6;
+    display: block;
+    &:link{
+        color: #EFE7D6;
+    }
+    &:visited{
+        color: #EFE7D6;
+    }
+    &:hover{
+        color: #EFE7D6;
+    }
+    &:active{
+        color: #742828;
+    }
+}
+footer{
+    background-color: #5A1E1E;
+    color: #F4EFE6;
+    padding: 5px;
+    margin: -8px;
+
+}
+nav{
+    background-color: #5A1E1E;
+    color: #F4EFE6;
+    margin: -8px;
+    margin-top: 16px;
+}
+ul{
+    justify-content: center;
+    display: flex;
+    list-style-type: none;
+    background-color: #742828;
+    border-radius: 12px;
+    margin: 0;
+    padding: 0px;
+}
+li a {
+  border-radius: 8px;
+  gap: 8px;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  text-decoration: none;
+  flex-wrap: wrap;
+  
+}
+li a:hover {
+  background-color: #111111;
+}
